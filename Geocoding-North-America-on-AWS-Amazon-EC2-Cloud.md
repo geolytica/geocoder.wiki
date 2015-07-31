@@ -68,10 +68,11 @@ The following parameters must be sent to http://geocoder.ca using either a GET o
 
 Parameter Name	Description	Permitted Values
 
-* locate	
-* The location may be a street address, an intersection, a zip code, an ip address or a latitude,longitude. 
+* **locate**	
+* The location may be a street address, an intersection, a zip code, city name, an ip address or a latitude,longitude. 
+* example
+[800 6th ave, NYC, NY, 10001](http://geocoder.ca/?locate=800%206th%20ave,%20NYC,%20NY,%2010001&geoit=xml)
 
-Example: http://geocoder.ca/?locate=800%206th%20ave,%20NYC,%20NY,%2010001&geoit=xml
 
 
 * strict	* Optional Parameter for enabling strict parsing of free form location input.	1.
@@ -383,5 +384,4 @@ sub geocodercareverse {
 	}
         return ($ststn,$stadr,$stcity,$stprov,$szip);
 }
-
 

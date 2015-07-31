@@ -53,7 +53,10 @@ http://myec2server.amazonaws.com/1600%20pennsylvania%20avenue,Washington,DC?geoi
 
 
 ###API in Depth
-Geocoder.ca provides a simple XML interface to do real-time automated geocoding for your application.
+
+Geocoder.ca RESTful API for geocoding comes with many output options.
+
+XML: The default output format is XML.
 
 JSON: If you wish to obtain JSON output, you must specify the (jsonp=1 and callback) or json=1 as input parameters
 
@@ -65,9 +68,13 @@ The following parameters must be sent to http://geocoder.ca using either a GET o
 
 Parameter Name	Description	Permitted Values
 
-locate	The location may be a street address, an intersection, a zip code, an ip address or any other combination of location entities. for example 330 metcalfe ottawa or metcalfe & wellington ottawa	This is a required parameter for forward geocoding. The other parameters (addresst, stno, city, etc) have been deprecated but will continue to be supported for backwards compatibility.
+* locate	
+* The location may be a street address, an intersection, a zip code, an ip address or a latitude,longitude. 
 
-strict	Optional Parameter for enabling strict parsing of free form location input.	1.
+Example: http://geocoder.ca/?locate=800%206th%20ave,%20NYC,%20NY,%2010001&geoit=xml
+
+
+* strict	* Optional Parameter for enabling strict parsing of free form location input.	1.
 standard	Return the properly formated "standartized" address in the response.	This is an optional parameter for address standardization. There is only one valid value: 1
 decimal	An integer positive number.	This is an optional parameter to limit the number of decimal places in the response. (note that a small number will reduce accuracy)
 geoit	The output type desired.	Only one of two allowed values: XML or CSV
@@ -376,7 +383,5 @@ sub geocodercareverse {
 	}
         return ($ststn,$stadr,$stcity,$stprov,$szip);
 }
-
-
 
 

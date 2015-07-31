@@ -22,18 +22,18 @@ The default api output is XML but you can also request the data in CSV, JSON and
 ####XML
 http://myec2server.amazonaws.com/1600%20pennsylvania%20avenue,Washington,DC
 ``
-<geodata>
-<latt>38.8745330000</latt>
-<longt>-76.9729480000</longt>
-<standard>
-<stnumber>1600</stnumber>
-<staddress>Pennsylvania Ave</staddress>
-<city>WASHINGTON</city>
-<prov>DC</prov>
-<confidence>0.8</confidence>
-</standard>
-<cid>-14375</cid>
-</geodata>
+``<geodata>
+``<latt>38.8745330000</latt>
+``<longt>-76.9729480000</longt>
+``<standard>
+``<stnumber>1600</stnumber>
+``<staddress>Pennsylvania Ave</staddress>
+``<city>WASHINGTON</city>
+``<prov>DC</prov>
+``<confidence>0.8</confidence>
+``</standard>
+``<cid>-14375</cid>
+``</geodata>
 ``
 ####JSON
 http://myec2server.amazonaws.com/1600%20pennsylvania%20avenue,Washington,DC?json=1

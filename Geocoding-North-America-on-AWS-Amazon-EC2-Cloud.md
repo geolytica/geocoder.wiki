@@ -1,7 +1,7 @@
 #Geocoder API
 
 ##Overview
-Geocoder.ca provides a geocoding engine for North America (USA and Canada)
+Geocoder.ca provides a geocoding engine for North America.
 
 Now available as an AMI (Amazon Machine Image) which means you can start your own geocoding engine on EC2 (Amazon's Server Cloud) to forward and reverse geocode locations in USA or Canada using our Geocoding API.
 

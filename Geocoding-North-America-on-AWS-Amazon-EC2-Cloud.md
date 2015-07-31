@@ -59,13 +59,14 @@ JSON: If you wish to obtain JSON output, you must specify the (jsonp=1 and callb
 
 CSV: You may also obtain output in CSV format by replacing geoit=XML with geoit=CSV
 
-Specifications:
-Input
-The following parameters must be sent to http://geocoder.ca using either a GET or POST HTTP method. (Use https://geocoder.ca to send and receive data encrypted over SSL)
+##Specifications:
+###Input
+The following parameters must be sent to http://geocoder.ca using either a GET or POST HTTP method.
 
 Parameter Name	Description	Permitted Values
-auth	The authentication code for unthrottled service.	A string up to 30 bytes long. This code identifies you as a premium user and keeps track of the number of lookups you make.
+
 locate	The location may be a street address, an intersection, a zip code, an ip address or any other combination of location entities. for example 330 metcalfe ottawa or metcalfe & wellington ottawa	This is a required parameter for forward geocoding. The other parameters (addresst, stno, city, etc) have been deprecated but will continue to be supported for backwards compatibility.
+
 strict	Optional Parameter for enabling strict parsing of free form location input.	1.
 standard	Return the properly formated "standartized" address in the response.	This is an optional parameter for address standardization. There is only one valid value: 1
 decimal	An integer positive number.	This is an optional parameter to limit the number of decimal places in the response. (note that a small number will reduce accuracy)

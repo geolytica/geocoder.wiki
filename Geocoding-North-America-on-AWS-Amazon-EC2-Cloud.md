@@ -3,10 +3,10 @@
 ##Overview
 Geocoder.ca has been fine tuning a geocoding engine for North America (USA and Canada) since 2004. Currently in its 11th year of operation it is a complete full stack geocoding engine.
 
-Now available as an AMI (Amazon Machine Image) which means you can start your own geocoding engine on EC2 (Amazon's Server Cloud) and start forward and reverse geocoding locations in USA or Canada using our Geocoding API.
+Now available as an AMI (Amazon Machine Image) which means you can start your own geocoding engine on EC2 (Amazon's Server Cloud) to forward and reverse geocode locations in USA or Canada using our Geocoding API.
 
 ##AMI Instance Sizing
-It will run on any type of instance from micro and up. However giving it more memory and cpu will make it run faster.
+It will run on any type of instance from micro and up. However more memory and cpu means faster geocoding.
 
 ##Installation 
 Just start an instance from the AMI and you are ready to go.
@@ -21,7 +21,7 @@ The default api output is XML but you can also request the data in CSV, JSON and
 
 ####XML
 http://myec2server.amazonaws.com/1600%20pennsylvania%20avenue,Washington,DC
-
+``
 <geodata>
 <latt>38.8745330000</latt>
 <longt>-76.9729480000</longt>
@@ -34,7 +34,7 @@ http://myec2server.amazonaws.com/1600%20pennsylvania%20avenue,Washington,DC
 </standard>
 <cid>-14375</cid>
 </geodata>
-
+``
 ####JSON
 http://myec2server.amazonaws.com/1600%20pennsylvania%20avenue,Washington,DC?json=1
 

@@ -62,9 +62,10 @@ JSON: If you wish to obtain JSON output, you must specify the (jsonp=1 and callb
 
 CSV: You may also obtain output in CSV format by replacing geoit=XML with geoit=CSV
 
+#/{locate}
 ##Specifications:
 ###Input
-The following parameters must be sent to http://geocoder.ca using either a GET or POST HTTP method.
+The following parameters must be sent using either a GET or POST HTTP method.
 
 ####Required Parameters 
 

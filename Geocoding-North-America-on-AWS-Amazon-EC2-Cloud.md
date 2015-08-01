@@ -6,7 +6,7 @@ Geocoder.ca provides a geocoding engine for North America.
 Now available as an AMI (Amazon Machine Image) which means you can start your own geocoding engine on EC2 (Amazon's Server Cloud) to forward and reverse geocode locations in USA or Canada using our Geocoding API.
 
 ##AMI Instance Sizing
-It will run on any EC2 type of instance type, from micro and up. However more memory and cpu means faster geocoding.
+It will run on any EC2 instance type, however more memory and cpu means faster geocoding.
 
 ##Installation 
 Just start an instance from the AMI and you are ready to go.

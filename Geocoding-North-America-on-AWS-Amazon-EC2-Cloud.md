@@ -69,7 +69,7 @@ The following parameters must be sent to http://geocoder.ca using either a GET o
 ####Required Parameters 
 
 * **locate**	
-* The location may be a street address, an intersection, a zip code, city name, an ip address or a latitude,longitude. 
+* The location may be a street address, an intersection, a zip code, city name, an ip address or a latitude,longitude. http://geocoder.ca/some_location?desired_output
 * example
 [800 6th ave, NYC, NY, 10001](http://geocoder.ca/?locate=800%206th%20ave,%20NYC,%20NY,%2010001&geoit=xml)
 

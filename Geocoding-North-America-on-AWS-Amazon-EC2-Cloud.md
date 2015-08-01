@@ -15,7 +15,7 @@ Just start an instance from the AMI and you are ready to go.
 
 After the instance has launched you can access the api internally at http://localhost or externally at http://myec2server.amazonaws.com/ 
 
-The default api output is XML, but you can also request the data in CSV, JSON and JSONp.
+The default api output is XML, you may also request CSV, JSON and JSONp output.
 
 ###Quick Start (For more examples http://geocoder.ca )
 

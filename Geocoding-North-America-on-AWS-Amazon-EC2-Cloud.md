@@ -54,7 +54,7 @@ http://myec2server.amazonaws.com/1600%20pennsylvania%20avenue,Washington,DC?geoi
 
 ###API in Depth
 
-Geocoder.ca RESTful API for geocoding comes with many output options.
+Geocoder.ca REST API for geocoding comes with the following output options.
 
 XML: The default output format is XML.
 

@@ -13,9 +13,9 @@ Just start an instance from the AMI and you are ready to go.
 
 ##API
 
-After the instance has launched you can access the api internally at http://localhost or externally at http://myec2server.amazonaws.com/ 
+After your instance has launched you can access the api internally at http://localhost or externally at http://myec2server.amazonaws.com/ 
 
-The default api output is XML, you may also request CSV, JSON and JSONp output.
+The default output is XML, you may also request CSV, JSON and JSONp.
 
 ###Quick Start (For more examples http://geocoder.ca )
 
@@ -70,11 +70,13 @@ The following parameters must be sent using either a GET or POST HTTP method.
 ####Required Parameters 
 
 * **locate**	
-* The location may be a street address, an intersection, a zip code, city name, an ip address or a latitude,longitude. http://geocoder.ca/some_location?desired_output
+* The location may be a street address, an intersection, a zip code, city name, an ip address or a latitude,longitude. **http://geocoder.ca/some_location?desired_output** or **http://geocoder.ca/?locate=some_location&desired_output**
 * example
-[800 6th ave, NYC, NY, 10001](http://geocoder.ca/?locate=800%206th%20ave,%20NYC,%20NY,%2010001&geoit=xml)
-
-
+1. [800 6th ave, NYC, NY, 10001](http://geocoder.ca/?locate=800%206th%20ave,%20NYC,%20NY,%2010001&geoit=xml)
+2. [40.7457538230498,-73.991026661377](http://geocoder.ca/40.7457538230498,-73.991026661377?geoit=xml)
+3. [IP Address ](http://geocoder.ca/167.88.16.21?geoit=xml)
+4. [Zip Code](http://geocoder.ca/75704-2933?json=1&standard=1&showcountry=1&moreinfo=1)
+5. [Geocoding and Address Standardization](http://geocoder.ca/525%20Lowrys%20Rd,%20Parksville,%20Colombie%20Britanique?geoit=xml)
 ####Optional Parameters 
 
 * strict	Optional Parameter for enabling strict parsing of free form location input.	1.

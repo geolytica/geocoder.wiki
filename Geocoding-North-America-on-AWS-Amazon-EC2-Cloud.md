@@ -71,7 +71,7 @@ The following parameters must be sent using either a GET or POST HTTP method.
 
 * **locate**	
 * The location may be a street address, an intersection, a zip code, city name, an ip address or a latitude,longitude. **http://geocoder.ca/some_location?desired_output** or **http://geocoder.ca/?locate=some_location&desired_output**
-* example
+### Examples
 1. [Street Address](http://geocoder.ca/?locate=800%206th%20ave,%20NYC,%20NY,%2010001&geoit=xml)
 2. [Latitude,Longitude Reverse Geocoding](http://geocoder.ca/40.7457538230498,-73.991026661377?geoit=xml)
 3. [IP Address ](http://geocoder.ca/167.88.16.21?geoit=xml)

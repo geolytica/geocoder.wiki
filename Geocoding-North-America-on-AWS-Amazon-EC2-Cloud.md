@@ -65,12 +65,12 @@ CSV: You may also obtain output in CSV format by replacing geoit=XML with geoit=
 #/{locate}
 ##Specifications:
 ###Input
-The following parameters must be sent using either a GET or POST HTTP method.
+The following parameters must be sent using either a GET or POST HTTP method on Port 80.
 
 ####Required Parameters 
 
 * **locate**	
-* The location may be a street address, an intersection, a zip code, city name, an ip address or a latitude,longitude. **http://geocoder.ca/some_location?desired_output** or **http://geocoder.ca/?locate=some_location&desired_output**
+* The only required parameter, **locate**, may be a street address, an intersection, a zip code, city name, an ip address or a latitude,longitude in North America (USA or Canada). **http://geocoder.ca/some_location?desired_output** or **http://geocoder.ca/?locate=some_location&desired_output**
 
 
 ###Examples

@@ -1,4 +1,4 @@
-#Geocoder API [on the Amazon Cloud](https://aws.amazon.com/marketplace/pp/B013CW6HOA)
+#[Geocoder API on the Amazon Cloud](https://aws.amazon.com/marketplace/pp/B013CW6HOA)
 
 ##Overview
 Geocoder.ca provides a geocoding engine for North America.

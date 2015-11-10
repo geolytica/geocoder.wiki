@@ -17,7 +17,8 @@ The databases come from a variety of sources, with the main ones being:
 * For the USA geocoder uses data from "TIGER/Line Shapefiles - New 2015 Shapefiles" and openaddresses.io.
 * For Canada it uses data from Statistics Canada Road Network Files and data.gc.ca
 * For Mexico it uses data from openaddresses.io
-``All the data sources we use are free/open data.
+
+>All the data sources we use are free/open data.
 
 ##API
 

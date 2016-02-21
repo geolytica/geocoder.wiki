@@ -1,7 +1,7 @@
 #[Geocoder API on the Amazon Cloud](https://aws.amazon.com/marketplace/pp/B013CW6HOA)
 
 ##Overview
-Geocoder.ca provides a geocoding engine for North America. Geocoding is an information retrieval process that is divided into Forward Geocoding (mapping a location to latitude,longitude) and Reverse Geocoding (mapping a latitude,longitude to a location). 
+Geocoder.ca provides a geocoding engine for North America (USA, Canada, Mexico). Geocoding is an information retrieval process that is divided into Forward Geocoding (mapping a location to latitude,longitude) and Reverse Geocoding (mapping a latitude,longitude to a location). 
 
 Now available as an AMI (Amazon Machine Image) which means you can start your own geocoding engine on EC2 (Amazon's Server Cloud) to forward and reverse geocode locations in USA or Canada using our Geocoding API via an HTTP request.
 

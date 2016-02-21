@@ -1,9 +1,9 @@
 #[Geocoder API on the Amazon Cloud](https://aws.amazon.com/marketplace/pp/B013CW6HOA)
 
 ##Overview
-Geocoder.ca provides a geocoding engine for North America.
+Geocoder.ca provides a geocoding engine for North America. Geocoding is an information retrieval process that is divided into Forward Geocoding (mapping a location to latitude,longitude) and Reverse Geocoding (mapping a latitude,longitude to a location). 
 
-Now available as an AMI (Amazon Machine Image) which means you can start your own geocoding engine on EC2 (Amazon's Server Cloud) to forward and reverse geocode locations in USA or Canada using our Geocoding API.
+Now available as an AMI (Amazon Machine Image) which means you can start your own geocoding engine on EC2 (Amazon's Server Cloud) to forward and reverse geocode locations in USA or Canada using our Geocoding API via an HTTP request.
 
 ##AMI Instance Sizing
 It will run on any EC2 instance type, however more memory & cpus = faster geocoding.
@@ -13,9 +13,9 @@ It will run on any EC2 instance type, however more memory & cpus = faster geocod
 Just start an instance from the AMI and you are ready to go.
 
 ##Geocoder Data
-The databases come from a variety of sources, with the main ones being:
-* For the USA geocoder uses data from "TIGER/Line Shapefiles - New 2015 Shapefiles" and openaddresses.io.
-* For Canada it uses data from Statistics Canada Road Network Files and data.gc.ca
+The databases come from a variety of sources:
+* For the USA, geocoder uses data from "TIGER/Line Shapefiles - New 2015 Shapefiles" and openaddresses.io.
+* For Canada, it uses data from Statistics Canada Road Network Files, openaddresses.io and data.gc.ca
 * For Mexico it uses data from openaddresses.io
 
 >All the data sources we use are free/open data.
@@ -28,8 +28,10 @@ The default output is XML, you may also request CSV, JSON and JSONp.
 
 ###Quick Start (For more examples http://geocoder.ca )
 
+###Examples (replace geocoder.ca with myec2server.amazonaws.com to run the example on your instance)
+
 ####XML
-http://myec2server.amazonaws.com/1600%20pennsylvania%20avenue,Washington,DC
+http://geocoder.ca/1600%20pennsylvania%20avenue,Washington,DC
 ``
    <geodata>
    <latt>38.8745330000</latt>
@@ -45,23 +47,89 @@ http://myec2server.amazonaws.com/1600%20pennsylvania%20avenue,Washington,DC
    </geodata>
 ``
 ####JSON
-http://myec2server.amazonaws.com/1600%20pennsylvania%20avenue,Washington,DC?json=1
+http://geocoder.ca/1600%20pennsylvania%20avenue,Washington,DC?json=1
 
 {"standard":{"staddress":"Pennsylvania Ave","stnumber":"1600","prov":"DC","city":"WASHINGTON","confidence":"0.8"},"longt":"-76.972948","cid":"-14377","latt":"38.874533"}
 
 
 ####JSONp
-http://myec2server.amazonaws.com/1600%20pennsylvania%20avenue,Washington,DC?json=1&callback=test
+http://geocoder.ca/1600%20pennsylvania%20avenue,Washington,DC?json=1&callback=test
 
 test({"standard":{"staddress":"Pennsylvania Ave","stnumber":"1600","prov":"DC","city":"WASHINGTON","confidence":"0.8"},"longt":"-76.972948","cid":"-14382","latt":"38.874533"});
 
 ####CSV
-http://myec2server.amazonaws.com/1600%20pennsylvania%20avenue,Washington,DC?geoit=csv
+http://geocoder.ca/1600%20pennsylvania%20avenue,Washington,DC?geoit=csv
 
 200,8,38.8745330000,-76.9729480000
 
 ####Reverse Geocoding
 http://geocoder.ca/38.8745330000,-76.9729480000?geoit=xml
+``
+  <result>
+  <geodata>
+  <latt>38.874533</latt>
+  <longt>-76.972948</longt>
+  <city>Washington</city>
+  <prov>DC</prov>
+  <postal>20020</postal>
+  <stnumber>2300</stnumber>
+  <staddress>Fairlawn Ave</staddress>
+  <inlatt>38.874533</inlatt>
+  <inlongt>-76.972948</inlongt>
+  <distance>0.000</distance>
+  <NearRoad>Fairlawn Ave</NearRoad>
+  <NearRoadDistance>0.000</NearRoadDistance>
+  <neighborhood>Hill East</neighborhood>
+  <TimeZone>America/New_York</TimeZone>
+  <AreaCode>202</AreaCode>
+  <confidence/>
+  <intersection>
+  <street1>Pennsylvania Ave</street1>
+  <street2>Fairlawn Ave</street2>
+  <lattx>38.874533</lattx>
+  <longtx>-76.972948</longtx>
+  <city>Washington</city>
+  <prov>DC</prov>
+  <distance>0.000</distance>
+  </intersection>
+  <major_intersection>
+  <street1>Pennsylvania Ave</street1>
+  <street2>Fairlawn Ave</street2>
+  <lattx>38.8745330000</lattx>
+  <longtx>-76.9729480000</longtx>
+  <city>Washington</city>
+  <prov>DC</prov>
+  <distance>0.000</distance>
+  </major_intersection>
+  <usa>
+  <latt>38.8745330000</latt>
+  <longt>-76.9729480000</longt>
+  <uscity>Washington</uscity>
+  <state>DC</state>
+  <zip>20020</zip>
+  <usstnumber>2300</usstnumber>
+  <usstaddress>Fairlawn Ave</usstaddress>
+  <inlatt>38.874533</inlatt>
+  <inlongt>-76.972948</inlongt>
+  <distance>0.000</distance>
+  </usa>
+  </geodata>
+  </result>
+  
+``
+####Fulltext Geocoding - Extracting and Geocoding Locations from free form text
+[This and That and The other Street Porters Lake NS]
+
+http://geocoder.ca/?scantext=This%20and%20That%20and%20The%20other%20Street%20Porters%20Lake%20NS&geoit=csv
+``
+"stnumber","staddress","city","prov","latitude","longitude","confidence"
+"","This St And That St","Porters Lake","NS","44.7383729970","-63.3054570622","1"
+"","The Other St And That St","Porters Lake","NS","44.7388921810","-63.3031862750","1"
+"","The Other St And This St","Porters Lake","NS","44.7378788277","-63.3051008290","1"
+"","The Other St","Porters Lake","NS","44.7381666313","-63.3046677934","0.6"
+"","That St","Porters Lake","NS","44.7386080551","-63.3038505835","0.4"
+"","This St","Porters Lake","NS","44.7383729810","-63.3054570770","0.3"
+``
 
 ###API in Depth
 
@@ -73,7 +141,7 @@ JSON: If you wish to obtain JSON output, you must specify the (jsonp=1 and callb
 
 CSV: You may also obtain output in CSV format by replacing geoit=XML with geoit=CSV
 
-#/{locate}
+#/{locate} 
 ##Specifications:
 ###Input
 The following parameters must be sent using either a GET or POST HTTP method on Port 80.
@@ -81,8 +149,12 @@ The following parameters must be sent using either a GET or POST HTTP method on 
 ####Required Parameters 
 
 * **locate**	
-* The only required parameter, **locate**, may be a street address, an intersection, a zip code, city name, an ip address or a latitude,longitude in North America (USA or Canada). **http://geocoder.ca/some_location?desired_output** or **http://geocoder.ca/?locate=some_location&desired_output**
+* The only required parameter, **locate**, may be a street address, an intersection, a zip code, city name, an ip address, a parcel identifier or a latitude,longitude in North America (USA or Canada). **http://geocoder.ca/some_location?desired_output** or **http://geocoder.ca/?locate=some_location&desired_output**
 
+#/?{scantext}
+
+* **scantext**	
+* The only required parameter for extracting and geocoding locations from free form text, **scantext**, may be a text input of any length containing locations described as street addresses, street intersections or city names.
 
 ###Examples
 
@@ -92,7 +164,9 @@ The following parameters must be sent using either a GET or POST HTTP method on 
 3. [IP Address ](http://geocoder.ca/167.88.16.21?geoit=xml) http://geocoder.ca/167.88.16.21?geoit=xml
 4. [Zip Code](http://geocoder.ca/75704-2933?json=1&standard=1&showcountry=1&moreinfo=1) http://geocoder.ca/75704-2933?json=1&standard=1&showcountry=1&moreinfo=1
 5. [Geocoding & Address Standardization](http://geocoder.ca/525%20Lowrys%20Rd,%20Parksville,%20Colombie%20Britanique?geoit=xml)
-http://geocoder.ca/525%20Lowrys%20Rd,%20Parksville,%20Colombie%20Britanique?geoit=xml
+http://geocoder.ca/525%20Lowry's%20Rd,%20Parksville,%20Colombie%20Britanique?geoit=xml
+6. [Extracting and Geocoding locations from free form text] This and That and The other Street Porters Lake NS (http://geocoder.ca/?scantext=This%20and%20That%20and%20The%20other%20Street%20Porters%20Lake%20NS&geoit=csv)
+
 
 ####Optional Parameters 
 

@@ -50,7 +50,7 @@ http://geocoder.ca/1600%20pennsylvania%20avenue,Washington,DC
 http://geocoder.ca/1600%20pennsylvania%20avenue,Washington,DC?json=1
 ``
     {"standard":{"staddress":"Pennsylvania Ave","stnumber":"1600","prov":"DC","city":"WASHINGTON","confidence":"0.8"},"longt":"-76.972948","cid":"-14377","latt":"38.874533"}
-``
+`<json>`
 
 ####JSONp
 http://geocoder.ca/1600%20pennsylvania%20avenue,Washington,DC?json=1&callback=test

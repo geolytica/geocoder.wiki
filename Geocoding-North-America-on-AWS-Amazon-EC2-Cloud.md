@@ -33,102 +33,102 @@ The default output is XML, you may also request CSV, JSON and JSONp.
 ####XML
 http://geocoder.ca/1600%20pennsylvania%20avenue,Washington,DC
 ``
-   <geodata>
-   <latt>38.8745330000</latt>
-   <longt>-76.9729480000</longt>
-   <standard>
-   <stnumber>1600</stnumber>
-   <staddress>Pennsylvania Ave</staddress>
-   <city>WASHINGTON</city>
-   <prov>DC</prov>
-   <confidence>0.8</confidence>
-   </standard>
-   <cid>-14375</cid>
-   </geodata>
-``
+    <geodata>
+    <latt>38.8745330000</latt>
+    <longt>-76.9729480000</longt>
+    <standard>
+    <stnumber>1600</stnumber>
+    <staddress>Pennsylvania Ave</staddress>
+    <city>WASHINGTON</city>
+    <prov>DC</prov>
+    <confidence>0.8</confidence>
+    </standard>
+    <cid>-14375</cid>
+    </geodata>
+`` 
 ####JSON
 http://geocoder.ca/1600%20pennsylvania%20avenue,Washington,DC?json=1
-
-{"standard":{"staddress":"Pennsylvania Ave","stnumber":"1600","prov":"DC","city":"WASHINGTON","confidence":"0.8"},"longt":"-76.972948","cid":"-14377","latt":"38.874533"}
-
+``
+    {"standard":{"staddress":"Pennsylvania Ave","stnumber":"1600","prov":"DC","city":"WASHINGTON","confidence":"0.8"},"longt":"-76.972948","cid":"-14377","latt":"38.874533"}
+``
 
 ####JSONp
 http://geocoder.ca/1600%20pennsylvania%20avenue,Washington,DC?json=1&callback=test
-
-test({"standard":{"staddress":"Pennsylvania Ave","stnumber":"1600","prov":"DC","city":"WASHINGTON","confidence":"0.8"},"longt":"-76.972948","cid":"-14382","latt":"38.874533"});
-
+``
+    test({"standard":{"staddress":"Pennsylvania Ave","stnumber":"1600","prov":"DC","city":"WASHINGTON","confidence":"0.8"},"longt":"-76.972948","cid":"-14382","latt":"38.874533"});
+``
 ####CSV
 http://geocoder.ca/1600%20pennsylvania%20avenue,Washington,DC?geoit=csv
-
-200,8,38.8745330000,-76.9729480000
-
+``
+    200,8,38.8745330000,-76.9729480000
+``
 ####Reverse Geocoding
 http://geocoder.ca/38.8745330000,-76.9729480000?geoit=xml
 ``
-  <result>
-  <geodata>
-  <latt>38.874533</latt>
-  <longt>-76.972948</longt>
-  <city>Washington</city>
-  <prov>DC</prov>
-  <postal>20020</postal>
-  <stnumber>2300</stnumber>
-  <staddress>Fairlawn Ave</staddress>
-  <inlatt>38.874533</inlatt>
-  <inlongt>-76.972948</inlongt>
-  <distance>0.000</distance>
-  <NearRoad>Fairlawn Ave</NearRoad>
-  <NearRoadDistance>0.000</NearRoadDistance>
-  <neighborhood>Hill East</neighborhood>
-  <TimeZone>America/New_York</TimeZone>
-  <AreaCode>202</AreaCode>
-  <confidence/>
-  <intersection>
-  <street1>Pennsylvania Ave</street1>
-  <street2>Fairlawn Ave</street2>
-  <lattx>38.874533</lattx>
-  <longtx>-76.972948</longtx>
-  <city>Washington</city>
-  <prov>DC</prov>
-  <distance>0.000</distance>
-  </intersection>
-  <major_intersection>
-  <street1>Pennsylvania Ave</street1>
-  <street2>Fairlawn Ave</street2>
-  <lattx>38.8745330000</lattx>
-  <longtx>-76.9729480000</longtx>
-  <city>Washington</city>
-  <prov>DC</prov>
-  <distance>0.000</distance>
-  </major_intersection>
-  <usa>
-  <latt>38.8745330000</latt>
-  <longt>-76.9729480000</longt>
-  <uscity>Washington</uscity>
-  <state>DC</state>
-  <zip>20020</zip>
-  <usstnumber>2300</usstnumber>
-  <usstaddress>Fairlawn Ave</usstaddress>
-  <inlatt>38.874533</inlatt>
-  <inlongt>-76.972948</inlongt>
-  <distance>0.000</distance>
-  </usa>
-  </geodata>
-  </result>
-  
+    <result>
+    <geodata>
+    <latt>38.874533</latt>
+    <longt>-76.972948</longt>
+    <city>Washington</city>
+    <prov>DC</prov>
+    <postal>20020</postal>
+    <stnumber>2300</stnumber>
+    <staddress>Fairlawn Ave</staddress>
+    <inlatt>38.874533</inlatt>
+    <inlongt>-76.972948</inlongt>
+    <distance>0.000</distance>
+    <NearRoad>Fairlawn Ave</NearRoad>
+    <NearRoadDistance>0.000</NearRoadDistance>
+    <neighborhood>Hill East</neighborhood>
+    <TimeZone>America/New_York</TimeZone>
+    <AreaCode>202</AreaCode>
+    <confidence/>
+    <intersection>
+    <street1>Pennsylvania Ave</street1>
+    <street2>Fairlawn Ave</street2>
+    <lattx>38.874533</lattx>
+    <longtx>-76.972948</longtx>
+    <city>Washington</city>
+    <prov>DC</prov>
+    <distance>0.000</distance>
+    </intersection>
+    <major_intersection>
+    <street1>Pennsylvania Ave</street1>
+    <street2>Fairlawn Ave</street2>
+    <lattx>38.8745330000</lattx>
+    <longtx>-76.9729480000</longtx>
+    <city>Washington</city>
+    <prov>DC</prov>
+    <distance>0.000</distance>
+    </major_intersection>
+    <usa>
+    <latt>38.8745330000</latt>
+    <longt>-76.9729480000</longt>
+    <uscity>Washington</uscity>
+    <state>DC</state>
+    <zip>20020</zip>
+    <usstnumber>2300</usstnumber>
+    <usstaddress>Fairlawn Ave</usstaddress>
+    <inlatt>38.874533</inlatt>
+    <inlongt>-76.972948</inlongt>
+    <distance>0.000</distance>
+    </usa>
+    </geodata>
+    </result>
+    
 ``
 ####Fulltext Geocoding - Extracting and Geocoding Locations from free form text
 [This and That and The other Street Porters Lake NS]
 
 http://geocoder.ca/?scantext=This%20and%20That%20and%20The%20other%20Street%20Porters%20Lake%20NS&geoit=csv
 ``
-"stnumber","staddress","city","prov","latitude","longitude","confidence"
-"","This St And That St","Porters Lake","NS","44.7383729970","-63.3054570622","1"
-"","The Other St And That St","Porters Lake","NS","44.7388921810","-63.3031862750","1"
-"","The Other St And This St","Porters Lake","NS","44.7378788277","-63.3051008290","1"
-"","The Other St","Porters Lake","NS","44.7381666313","-63.3046677934","0.6"
-"","That St","Porters Lake","NS","44.7386080551","-63.3038505835","0.4"
-"","This St","Porters Lake","NS","44.7383729810","-63.3054570770","0.3"
+    "stnumber","staddress","city","prov","latitude","longitude","confidence"
+    "","This St And That St","Porters Lake","NS","44.7383729970","-63.3054570622","1"
+    "","The Other St And That St","Porters Lake","NS","44.7388921810","-63.3031862750","1"
+    "","The Other St And This St","Porters Lake","NS","44.7378788277","-63.3051008290","1"
+    "","The Other St","Porters Lake","NS","44.7381666313","-63.3046677934","0.6"
+    "","That St","Porters Lake","NS","44.7386080551","-63.3038505835","0.4"
+    "","This St","Porters Lake","NS","44.7383729810","-63.3054570770","0.3"
 ``
 
 ###API in Depth

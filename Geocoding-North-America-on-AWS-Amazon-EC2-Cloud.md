@@ -60,6 +60,8 @@ http://myec2server.amazonaws.com/1600%20pennsylvania%20avenue,Washington,DC?geoi
 
 200,8,38.8745330000,-76.9729480000
 
+####Reverse Geocoding
+http://geocoder.ca/38.8745330000,-76.9729480000?geoit=xml
 
 ###API in Depth
 

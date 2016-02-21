@@ -130,6 +130,31 @@ http://geocoder.ca/?scantext=This%20and%20That%20and%20The%20other%20Street%20Po
     "","This St","Porters Lake","NS","44.7383729810","-63.3054570770","0.3"
 ```
 
+####Get postal code polygon boundary
+http://geocoder.ca/?postal=k2c1n5&geoit=xml&getpolygon=1
+```xml
+<geodata>
+    <latt>45.368932</latt>
+    <longt>-75.701939</longt>
+    <postal>K2C1N5</postal>
+    <boundary>
+     45.365633,-75.700757,45.369154,-75.700748,45.370316,-75.701609,45.370624,-75.704641,45.370624,-75.704641,45.365633,-75.700757,
+    </boundary>
+    <AreaCode>613</AreaCode>
+    <TimeZone>America/Toronto</TimeZone>
+    <standard>
+     <stnumber>1</stnumber>
+     <staddress/>
+     <city>Ottawa</city>
+     <prov>ON</prov>
+     <confidence>0.9</confidence>
+    </standard>
+</geodata>
+```
+####Canadian Parcel Geocoding
+http://geocoder.ca/W5M-07-53-30-NE?geoit=xml
+
+
 ###API in Depth
 
 Geocoder.ca REST API for geocoding comes with the following output options.
@@ -155,17 +180,9 @@ The following parameters must be sent using either a GET or POST HTTP method on 
 * **scantext**	
 * The only required parameter for extracting and geocoding locations from free form text, **scantext**, may be a text input of any length containing locations described as street addresses, street intersections or city names.
 
-###Examples
+### More Examples
 
-
-1. [Street Address](http://geocoder.ca/?locate=800%206th%20ave,%20NYC,%20NY,%2010001&geoit=xml) http://geocoder.ca/?locate=800%206th%20ave,%20NYC,%20NY,%2010001&geoit=xml
-2. [Latitude,Longitude Reverse Geocoding](http://geocoder.ca/40.7457538230498,-73.991026661377?geoit=xml) http://geocoder.ca/40.7457538230498,-73.991026661377?geoit=xml
-3. [IP Address ](http://geocoder.ca/167.88.16.21?geoit=xml) http://geocoder.ca/167.88.16.21?geoit=xml
-4. [Zip Code](http://geocoder.ca/75704-2933?json=1&standard=1&showcountry=1&moreinfo=1) http://geocoder.ca/75704-2933?json=1&standard=1&showcountry=1&moreinfo=1
-5. [Geocoding & Address Standardization](http://geocoder.ca/525%20Lowrys%20Rd,%20Parksville,%20Colombie%20Britanique?geoit=xml)
-http://geocoder.ca/525%20Lowry's%20Rd,%20Parksville,%20Colombie%20Britanique?geoit=xml
-6. [Extracting and Geocoding locations from free form text] This and That and The other Street Porters Lake NS (http://geocoder.ca/?scantext=This%20and%20That%20and%20The%20other%20Street%20Porters%20Lake%20NS&geoit=csv)
-
+See http://geocoder.ca/?examples=1#recent
 
 ####Optional Parameters 
 

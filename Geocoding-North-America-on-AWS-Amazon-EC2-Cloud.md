@@ -32,7 +32,7 @@ The default output is XML, you may also request CSV, JSON and JSONp.
 
 ####XML
 http://geocoder.ca/1600%20pennsylvania%20avenue,Washington,DC
-`
+```xml
     <geodata>
     <latt>38.8745330000</latt>
     <longt>-76.9729480000</longt>
@@ -45,7 +45,7 @@ http://geocoder.ca/1600%20pennsylvania%20avenue,Washington,DC
     </standard>
     <cid>-14375</cid>
     </geodata>
-` 
+```
 ####JSON
 http://geocoder.ca/1600%20pennsylvania%20avenue,Washington,DC?json=1
 ``

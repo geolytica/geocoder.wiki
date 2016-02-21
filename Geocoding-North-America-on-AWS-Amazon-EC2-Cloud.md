@@ -48,23 +48,23 @@ http://geocoder.ca/1600%20pennsylvania%20avenue,Washington,DC
 ```
 ####JSON
 http://geocoder.ca/1600%20pennsylvania%20avenue,Washington,DC?json=1
-``
+```json
     {"standard":{"staddress":"Pennsylvania Ave","stnumber":"1600","prov":"DC","city":"WASHINGTON","confidence":"0.8"},"longt":"-76.972948","cid":"-14377","latt":"38.874533"}
-`<json>`
+```
 
 ####JSONp
 http://geocoder.ca/1600%20pennsylvania%20avenue,Washington,DC?json=1&callback=test
-``
+```json
     test({"standard":{"staddress":"Pennsylvania Ave","stnumber":"1600","prov":"DC","city":"WASHINGTON","confidence":"0.8"},"longt":"-76.972948","cid":"-14382","latt":"38.874533"});
-``
+```
 ####CSV
 http://geocoder.ca/1600%20pennsylvania%20avenue,Washington,DC?geoit=csv
-``
+```csv
     200,8,38.8745330000,-76.9729480000
-``
+```
 ####Reverse Geocoding
 http://geocoder.ca/38.8745330000,-76.9729480000?geoit=xml
-``
+```xml
     <result>
     <geodata>
     <latt>38.874533</latt>
@@ -114,14 +114,13 @@ http://geocoder.ca/38.8745330000,-76.9729480000?geoit=xml
     <distance>0.000</distance>
     </usa>
     </geodata>
-    </result>
-    
-``
+    </result> 
+```
 ####Fulltext Geocoding - Extracting and Geocoding Locations from free form text
 [This and That and The other Street Porters Lake NS]
 
 http://geocoder.ca/?scantext=This%20and%20That%20and%20The%20other%20Street%20Porters%20Lake%20NS&geoit=csv
-``
+```csv
     "stnumber","staddress","city","prov","latitude","longitude","confidence"
     "","This St And That St","Porters Lake","NS","44.7383729970","-63.3054570622","1"
     "","The Other St And That St","Porters Lake","NS","44.7388921810","-63.3031862750","1"
@@ -129,7 +128,7 @@ http://geocoder.ca/?scantext=This%20and%20That%20and%20The%20other%20Street%20Po
     "","The Other St","Porters Lake","NS","44.7381666313","-63.3046677934","0.6"
     "","That St","Porters Lake","NS","44.7386080551","-63.3038505835","0.4"
     "","This St","Porters Lake","NS","44.7383729810","-63.3054570770","0.3"
-``
+```
 
 ###API in Depth
 

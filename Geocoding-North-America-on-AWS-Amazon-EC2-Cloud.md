@@ -25,7 +25,7 @@ The databases come from a variety of sources:
 
 After your instance has launched you can access the api internally at http://localhost or externally at http://myec2server.amazonaws.com/ 
 
-The default output is XML, you may also request CSV, JSON and JSONp.
+The default output is XML, you may also request CSV, JSON or JSONp.
 
 ###Quick Start (For more examples http://geocoder.ca )
 

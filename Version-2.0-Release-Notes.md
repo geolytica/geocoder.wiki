@@ -12,7 +12,7 @@ The main features added on version 2.0 are:
 
 5. Reverse geocoding now includes neighborhood data, time zones, area codes, zip+4 codes, census data
 
-6. The *showaddrs* parameter shows all addresses and census data associated with a postal/zip code
+6. The *showaddrs* parameter shows all addresses and census data associated with a postal/zip code. eg: http://geocoder.ca/R2V1K1?showaddrs=R2V1K1&geoit=xml
 
 
 See the API for details

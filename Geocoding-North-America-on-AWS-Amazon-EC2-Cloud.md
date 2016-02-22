@@ -29,7 +29,7 @@ The default output is XML, you may also request CSV, JSON and JSONp.
 ###Quick Start (For more examples http://geocoder.ca )
 
 ###Examples 
-######(replace geocoder.ca with myec2server.amazonaws.com to run the example on your instance)
+*(replace geocoder.ca with myec2server.amazonaws.com to run the example on your instance)
 
 ####XML
 http://geocoder.ca/1600%20pennsylvania%20avenue,Washington,DC
@@ -131,7 +131,14 @@ http://geocoder.ca/?scantext=This%20and%20That%20and%20The%20other%20Street%20Po
     "","This St","Porters Lake","NS","44.7383729810","-63.3054570770","0.3"
 ```
 
-####Get postal code polygon boundary
+####US Zip+4 Code Info
+http://geocoder.ca/?postal=75704-2933&geoit=xml&json=1&standard=1&showcountry=1&moreinfo=1
+```json
+    {"country":"US","standard":
+     {"staddress":"County Road 468","stnumber":"13501","prov":"TX","city":"Tyler","postal":"757042933","confidence":"0.8"},"longt":"-95.392415","TimeZone":"America/Chicago","county":"SMITH","AreaCode":"430,903","latt":"32.424704"}
+```
+
+####Get Canadian postal code polygon boundary
 http://geocoder.ca/?postal=k2c1n5&geoit=xml&getpolygon=1
 ```xml
 <geodata>
@@ -152,6 +159,20 @@ http://geocoder.ca/?postal=k2c1n5&geoit=xml&getpolygon=1
     </standard>
 </geodata>
 ```
+
+####Geocoding Intersections
+http://geocoder.ca/?locate=Highway+401+%26+Yonge+Toronto&geoit=xml
+```xml
+    <geodata>
+     <latt>43.753504</latt>
+     <longt>-79.408326</longt>
+     <city>Toronto</city>
+     <prov>ON</prov>
+     <street1>Yonge ST</street1>
+     <street2>401 HWY</street2>
+    </geodata>
+```
+
 ####Canadian Parcel Geocoding
 http://geocoder.ca/W5M-07-53-30-NE?geoit=xml
 

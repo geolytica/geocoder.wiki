@@ -177,6 +177,20 @@ http://geocoder.ca/?locate=Highway+401+%26+Yonge+Toronto&geoit=xml
     </geodata>
 ```
 
+####IP Address Geocoding
+http://geocoder.ca/24.122.3.136?geoit=xml
+```xml
+    <result>
+     <geodata>
+     <latt>45.504138</latt>
+     <longt>-75.811115</longt>
+     <city>CHELSEA</city>
+     <prov>QC</prov>
+     <postal>J9B1R5</postal>
+     </geodata>
+    </result>
+```
+
 ####Canadian Parcel Geocoding
 http://geocoder.ca/W5M-07-53-30-NE?geoit=xml
 
@@ -338,10 +352,21 @@ Extra parameters :
 
 You may also make reverse geocoding lookups using a Canadian postal code or a US zip code as input. The output may be provided in XML or Jsonp. 
 
+##Accuracy and Coverage
 
+We currently have over 99% coverage in the USA and Canada, and over 94% accuracy (result within 100m of ground truth/actual location). Our testing methodology and results may be seen here: https://github.com/eruci/openaddresses/tree/master/test
 
-###Matching Functions:
-You can match partial street names. 
+####What is the geocoding accuracy?
+We generally return two types of geocoding results, Rooftop / Parcel Geocoding and Street Interpolation Geocoding. (The other types as based on postal/zip codes, city/neighborhood names, ip addresses, etc). 
+
+Rooftop / Parcel Geocoding is the most precise Geocoding methodology because it returns an exact match to a single address point (normally placed at the center of the "roof" of the property/parcel, hence "Rooftop".)
+
+Street Interpolation Geocoding works by estimating a location in a known address range, a method also known as address intepolation. The geocoding algorithm matches an address to a street and a specific segment then interpolates the position within that segment. Since this is an approximation, this method is generally less accurate than the "Rooftop" method.
+Currently over 40% of the geocoding requests we receive return Rooftop results with Confidence Score = 1.
+Interpolated results have a maximum Confidence Score of 0.9.
+for Example:
+1. [2525 Olympic ST, SPRINGFIELD, OR 97477 (Rooftop)](http://geocoder.ca/?locate=2525%20Olympic%20ST,%20SPRINGFIELD,%20OR)
+2. [2524 Olympic ST, SPRINGFIELD, OR 97477 (Interpolated)](http://geocoder.ca/?locate=2525%20Olympic%20ST,%20SPRINGFIELD,%20OR)
 
 #More API Examples
 See [Geocoder.ca](http://geocoder.ca) and [Premium API Docs](http://geocoder.ca/?premium_api=1)

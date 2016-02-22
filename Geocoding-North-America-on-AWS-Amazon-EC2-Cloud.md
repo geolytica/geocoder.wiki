@@ -164,6 +164,65 @@ http://geocoder.ca/?postal=k2c1n5&geoit=xml&getpolygon=1
 </geodata>
 ```
 
+####Show Streets and Census Data for a Postal/Zip Code
+http://geocoder.ca/R2V1K1?showaddrs=R2V1K1&geoit=xml
+```xml
+    <geodata>
+    <latt>49.941366</latt>
+    <longt>-97.116340</longt>
+    <postal>R2V1K1</postal>
+    <AreaCode>204</AreaCode>
+    <TimeZone>America/Winnipeg</TimeZone>
+    <standard>
+     <stnumber>1</stnumber>
+     <staddress/>
+     <city>Winnipeg</city>
+     <prov>MB</prov>
+     <confidence>0.9</confidence>
+    </standard>
+    <SDNAME>Winnipeg</SDNAME>
+    <CDUID>4611</CDUID>
+    <CDNAME>Division No. 11</CDNAME>
+    <ERNAME>Winnipeg</ERNAME>
+    <CCSNAME/>
+    <ERUID>4650</ERUID>
+    <SACCODE>602</SACCODE>
+    <SACTYPE>1</SACTYPE>
+    <CDTYPE>CDR</CDTYPE>
+    <CSDTYPE>CY</CSDTYPE>
+    <CTUID>6020553.00</CTUID>
+    <CTNAME>0553.00</CTNAME>
+    <CMAUID>602</CMAUID>
+    <CMANAME>Winnipeg</CMANAME>
+    <CMATYPE>B</CMATYPE>
+    <CMAPUID>46602</CMAPUID>
+    <streets>
+     <street>222,Forrest AVE,Winnipeg,MB R2V1K1</street>
+     <street>224,Forrest AVE,Winnipeg,MB R2V1K1</street>
+     <street>226,Forrest AVE,Winnipeg,MB R2V1K1</street>
+     <street>228,Forrest AVE,Winnipeg,MB R2V1K1</street>
+     <street>230,Forrest AVE,Winnipeg,MB R2V1K1</street>
+     <street>232,Forrest AVE,Winnipeg,MB R2V1K1</street>
+     <street>236,Forrest AVE,Winnipeg,MB R2V1K1</street>
+     <street>238,Forrest AVE,Winnipeg,MB R2V1K1</street>
+     <street>240,Forrest AVE,Winnipeg,MB R2V1K1</street>
+     <street>242,Forrest AVE,Winnipeg,MB R2V1K1</street>
+     <street>246,Forrest AVE,Winnipeg,MB R2V1K1</street>
+     <street>248,Forrest AVE,Winnipeg,MB R2V1K1</street>
+     <street>254,Forrest AVE,Winnipeg,MB R2V1K1</street>
+     <street>258,Forrest AVE,Winnipeg,MB R2V1K1</street>
+     <street>260,Forrest AVE,Winnipeg,MB R2V1K1</street>
+     <street>264,Forrest AVE,Winnipeg,MB R2V1K1</street>
+     <street>268,Forrest AVE,Winnipeg,MB R2V1K1</street>
+     <street>270,Forrest AVE,Winnipeg,MB R2V1K1</street>
+     <street>272,Forrest AVE,Winnipeg,MB R2V1K1</street>
+     <street>212,Forrest AVE,Winnipeg,MB R2V1K1</street>
+     <street>214,Forrest AVE,Winnipeg,MB R2V1K1</street>
+     <street>216,Forrest AVE,Winnipeg,MB R2V1K1</street>
+     <street>220,Forrest AVE,Winnipeg,MB R2V1K1</street>
+    </streets>
+</geodata>
+```
 ####Geocoding Intersections
 http://geocoder.ca/?locate=Highway+401+%26+Yonge+Toronto&geoit=xml
 ```xml

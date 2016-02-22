@@ -7,7 +7,8 @@ Now available as an AMI (Amazon Machine Image) which means you can start your ow
 
 ##AMI Instance Sizing
 It will run on any EC2 instance type, however more memory & cpus = faster geocoding.
-(when the instance has just started it might be slow - 1-4 seconds per query, because it is building and optimizing indexes. Also, it very much depends on the instance type, a micro instance with 1G ram and 1CPU can not deliver performance faster that 1 second per query because it has to swap in and out an index of size 48G in just 0.5G of RAM. For best performance get an instance with 24G of RAM, or more...)
+(when the instance has just started it might be slow - 1-4 seconds per query, because it is building and optimizing indexes. Everything will be optimized for your instance type in about 5-25 minutes. Be patient.
+Also, performance depends on the instance type, a micro instance with 1G ram and 1CPU can not deliver responses faster that 1 second per query because it has to swap in and out an index of size 48G in just 0.5G of RAM. For best performance get an instance with 24G of RAM, or more...)
 
 ##Installation 
 Just start an instance from the AMI and you are ready to go.

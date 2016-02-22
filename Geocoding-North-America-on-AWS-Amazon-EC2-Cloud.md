@@ -369,7 +369,7 @@ for Example:
 
 1. [2525 Olympic ST, SPRINGFIELD, OR 97477 (Rooftop)](http://geocoder.ca/?locate=2525%20Olympic%20ST,%20SPRINGFIELD,%20OR)
 
-2. [2524 Olympic ST, SPRINGFIELD, OR 97477 (Interpolated)](http://geocoder.ca/?locate=2525%20Olympic%20ST,%20SPRINGFIELD,%20OR)
+2. [2524 Olympic ST, SPRINGFIELD, OR 97477 (Interpolated)](http://geocoder.ca/?locate=2524%20Olympic%20ST,%20SPRINGFIELD,%20OR)
 
 #More API Examples
 See [Geocoder.ca](http://geocoder.ca) and [Premium API Docs](http://geocoder.ca/?premium_api=1)

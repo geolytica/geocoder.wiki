@@ -8,7 +8,7 @@ The main features added on version 2.0 are:
 
 3. US Tiger TIGER/Line 2015 data and openaddresses.io data (as of Feb 2016)
 
-4. RoofTop vs Interpolated parameter indicating the type of geocoding method used. (over 40% of requests now return "RoofTop" results)
+4. RoofTop vs Interpolated parameter indicating the type of geocoding method used. (over 40% of requests now return "RoofTop" results) Confidence Score=1 indicates RoofTop result, anything else is Interpolated.
 
 5. Reverse geocoding now includes neighborhood data, time zones, area codes, zip+4 codes, census data
 

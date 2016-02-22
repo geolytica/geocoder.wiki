@@ -230,6 +230,8 @@ The output could contain an error code. If your query does not produce coordinat
  
 These are the error codes that could be returned upon an unsuccessful lookup:
 
+* 000 Licensing Problem.
+
 * 005 Postal Code is not in the proper Format.
 
 * 004 Specify either a Canadian province two letter code or a US two letter state abbreviation.

@@ -143,6 +143,11 @@ http://geocoder.ca/?postal=75704-2933&geoit=xml&json=1&standard=1&showcountry=1&
 "longt":"-95.392415","TimeZone":"America/Chicago","county":"SMITH","AreaCode":"430,903","latt":"32.424704"}
 ```
 
+####Canadian Postal Code Info
+http://geocoder.ca/?postal=k2c1n5&geoit=xml&json=1&standard=1&showcountry=1&moreinfo=1
+```JSON
+{"country":"CA","standard":{"staddress":{},"stnumber":"1","prov":"ON","city":"Ottawa","confidence":"0.9"},"longt":"-75.701939","TimeZone":"America/Toronto","postal":"K2C1N5","AreaCode":"613","latt":"45.368932"}
+```
 ####Get Canadian postal code polygon boundary
 http://geocoder.ca/?postal=k2c1n5&geoit=xml&getpolygon=1
 ```xml

@@ -312,6 +312,7 @@ addresst	(Deprecated) The name of the street address.	(Deprecated) A string no l
 ###Output
 The output may contain the following XML formated parameters.
 
+* cid                   Call id. (you may also supply your own id=<your id> to track queries)
 * Parameter Name	Description	Expected Output Values
 * latt	The latitude.	A decimal number.
 * longt	The longitude.	A decimal number.

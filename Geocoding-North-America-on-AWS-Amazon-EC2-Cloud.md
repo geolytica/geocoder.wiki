@@ -179,6 +179,7 @@ The following parameters must be sent using either a GET or POST HTTP method on 
 
 * **scantext**	
 * The only required parameter for extracting and geocoding locations from free form text, **scantext**, may be a text input of any length containing locations described as street addresses, street intersections or city names.
+* *scantext* differs from *locate* by returning *all* locations that are matched in text (ordered by confidence score), while *locate* only returns the top result.
 
 ### More Examples
 

@@ -29,7 +29,7 @@ The default output is XML, you may also request CSV, JSON and JSONp.
 ###Quick Start (For more examples http://geocoder.ca )
 
 ###Examples 
-#####(replace geocoder.ca with myec2server.amazonaws.com to run the example on your instance)
+######(replace geocoder.ca with myec2server.amazonaws.com to run the example on your instance)
 
 ####XML
 http://geocoder.ca/1600%20pennsylvania%20avenue,Washington,DC

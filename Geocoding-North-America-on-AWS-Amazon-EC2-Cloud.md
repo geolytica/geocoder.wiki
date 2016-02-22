@@ -365,7 +365,10 @@ Street Interpolation Geocoding works by estimating a location in a known address
 Currently over 40% of the geocoding requests we receive return Rooftop results with Confidence Score = 1.
 Interpolated results have a maximum Confidence Score of 0.9.
 for Example:
+
+
 1. [2525 Olympic ST, SPRINGFIELD, OR 97477 (Rooftop)](http://geocoder.ca/?locate=2525%20Olympic%20ST,%20SPRINGFIELD,%20OR)
+
 2. [2524 Olympic ST, SPRINGFIELD, OR 97477 (Interpolated)](http://geocoder.ca/?locate=2525%20Olympic%20ST,%20SPRINGFIELD,%20OR)
 
 #More API Examples

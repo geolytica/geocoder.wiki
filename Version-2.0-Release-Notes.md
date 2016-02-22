@@ -15,5 +15,5 @@ The main features added on version 2.0 are:
 6. The *showaddrs* parameter shows all addresses and census data associated with a postal/zip code. eg: http://geocoder.ca/R2V1K1?showaddrs=R2V1K1&geoit=xml
 
 
-See the API for details
+See the [API](http://geocoder.ca/?premium_api=1) for details
 

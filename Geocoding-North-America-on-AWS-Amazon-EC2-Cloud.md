@@ -50,13 +50,16 @@ http://geocoder.ca/1600%20pennsylvania%20avenue,Washington,DC
 ####JSON
 http://geocoder.ca/1600%20pennsylvania%20avenue,Washington,DC?json=1
 ```json
-    {"standard":{"staddress":"Pennsylvania Ave","stnumber":"1600","prov":"DC","city":"WASHINGTON","confidence":"0.8"},"longt":"-76.972948","cid":"-14377","latt":"38.874533"}
+    {"standard":{"staddress":"Pennsylvania Ave","stnumber":"1600","prov":"DC","city":"WASHINGTON","confidence":"0.8"},
+    "longt":"-76.972948","cid":"-14377","latt":"38.874533"}
 ```
 
 ####JSONp
 http://geocoder.ca/1600%20pennsylvania%20avenue,Washington,DC?json=1&callback=test
 ```json
-    test({"standard":{"staddress":"Pennsylvania Ave","stnumber":"1600","prov":"DC","city":"WASHINGTON","confidence":"0.8"},"longt":"-76.972948","cid":"-14382","latt":"38.874533"});
+    test({"standard":
+    {"staddress":"Pennsylvania Ave","stnumber":"1600","prov":"DC","city":"WASHINGTON","confidence":"0.8"},
+    "longt":"-76.972948","cid":"-14382","latt":"38.874533"});
 ```
 ####CSV
 http://geocoder.ca/1600%20pennsylvania%20avenue,Washington,DC?geoit=csv
@@ -135,7 +138,8 @@ http://geocoder.ca/?scantext=This%20and%20That%20and%20The%20other%20Street%20Po
 http://geocoder.ca/?postal=75704-2933&geoit=xml&json=1&standard=1&showcountry=1&moreinfo=1
 ```json
     {"country":"US","standard":
-     {"staddress":"County Road 468","stnumber":"13501","prov":"TX","city":"Tyler","postal":"757042933","confidence":"0.8"},"longt":"-95.392415","TimeZone":"America/Chicago","county":"SMITH","AreaCode":"430,903","latt":"32.424704"}
+     {"staddress":"County Road 468","stnumber":"13501","prov":"TX","city":"Tyler","postal":"757042933","confidence":"0.8"},      
+"longt":"-95.392415","TimeZone":"America/Chicago","county":"SMITH","AreaCode":"430,903","latt":"32.424704"}
 ```
 
 ####Get Canadian postal code polygon boundary

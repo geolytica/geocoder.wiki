@@ -259,6 +259,31 @@ http://geocoder.ca/24.122.3.136?geoit=xml
 ####Canadian Parcel Geocoding
 http://geocoder.ca/W5M-07-53-30-NE?geoit=xml
 
+```XML
+    <result>
+     <geodata>
+      <latt>53.608060</latt>
+      <longt>-115.011890</longt>
+      <city>Entwistle</city>
+      <prov>AB</prov>
+      <postal>T0E0T0</postal>
+      <stnumber>53421</stnumber>
+      <staddress>Range Road 75A</staddress>
+      <inlatt>53.6085064142001</inlatt>
+      <inlongt>-115.011165788</inlongt>
+      <distance>0.069</distance>
+      <NearRoad>Range Road 75A</NearRoad>
+      <NearRoadDistance>0.011</NearRoadDistance>
+      <betweenRoad1>50</betweenRoad1>
+      <betweenRoad2>Township Road 534c</betweenRoad2>
+      <TimeZone>America/Edmonton</TimeZone>
+      <LSD>LSD-09 SEC-30 TWP-053 RGE-07 MER-5</LSD>
+      <AreaCode>780</AreaCode>
+      <confidence>1</confidence>
+    </geodata>
+    </result>
+
+```
 
 ###API in Depth
 

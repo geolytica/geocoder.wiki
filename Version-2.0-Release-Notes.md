@@ -1,6 +1,6 @@
 # Forward and Reverse Geocoder (USA Canada) version 2.0 Release Notes
-This version provides many performance enhancements as well as new functionality. We have also increased Coverage to over 99% and Accuracy to over 94%. 
-The main features added on this version are:
+2.0 is a major release. This version provides many performance enhancements as well as new functionality. We have also increased Coverage to over 99% and Accuracy to over 94%. 
+The main features added on version 2.0 are:
 
 1. Fulltext Geocoding - Extracting and Geocoding Locations from free form text, using the scantext parameter. eg: http://geocoder.ca/?scantext=this,%20that%20and%20the%20other%20street%20porters%20lake%20NS&geoit=xml
 

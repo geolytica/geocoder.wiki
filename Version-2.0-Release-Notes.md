@@ -1,4 +1,9 @@
 # Forward and Reverse Geocoder (USA Canada) version 2.0 Release Notes
+
+While older versions of Geocoder (1.1 and 1.1c) will continue to be available, we encourage users to migrate to the latest version of Geocoder (2.0) for better Coverage, Accuracy and Performance.
+
+Released on February 23, 2016
+
 2.0 is a major release. This version provides many performance enhancements as well as new functionality. We have also increased Coverage to over 99% and Accuracy to over 94%. 
 The main features added on version 2.0 are:
 
@@ -17,4 +22,3 @@ The main features added on version 2.0 are:
 7. Performance enhancements. We've optimized performance parameters for various instance types. For eg, on a M4x10xLarge instance you can get about 100 geocodes per second on forward geocoding, and about 50 per second on reverse geocoding.
 
 See the [API](http://geocoder.ca/?premium_api=1) for details
-

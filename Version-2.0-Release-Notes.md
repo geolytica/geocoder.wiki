@@ -1,6 +1,6 @@
 # Forward and Reverse Geocoder (USA Canada) version 2.0 Release Notes
 
-While older versions of Geocoder (1.1 and 1.1c) will continue to be available, we encourage users to migrate to the latest version of Geocoder (2.0) for better Coverage, Accuracy and Performance.
+While older versions of Geocoder (1.0 and 1.1c) will continue to be available, we encourage users to migrate to the latest version of Geocoder (2.0) for better Coverage, Accuracy and Performance.
 
 Released on February 23, 2016
 

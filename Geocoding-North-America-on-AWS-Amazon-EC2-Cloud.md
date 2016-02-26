@@ -252,6 +252,8 @@ http://geocoder.ca/24.122.3.136?geoit=xml
      <city>CHELSEA</city>
      <prov>QC</prov>
      <postal>J9B1R5</postal>
+     <TimeZone>America/Montreal</TimeZone>
+     <AreaCode>819</AreaCode>
      </geodata>
     </result>
 ```

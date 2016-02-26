@@ -2,7 +2,7 @@
 
 While older versions of Geocoder (1.0 and 1.1c) will continue to be available, we encourage users to migrate to the latest version of Geocoder (2.0) for better Coverage, Accuracy and Performance.
 
-Released on February 23, 2016
+Released on February 23, 2016 [Forward and Reverse Geocoder North America (USA, Canada, Mexico)](https://aws.amazon.com/marketplace/pp/B013CW6HOA)
 
 2.0 is a major release. This version provides many performance enhancements as well as new functionality. We have also increased Coverage to over 99% and Accuracy to over 94%. 
 The main features added on version 2.0 are:

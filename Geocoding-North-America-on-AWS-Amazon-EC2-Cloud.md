@@ -229,6 +229,31 @@ http://geocoder.ca/R2V1K1?showaddrs=R2V1K1&geoit=xml
     </streets>
 </geodata>
 ```
+####Match Partial Street Names
+http://geocoder.ca/?cityname=Ottawa&provname=on&streetname=metcalfe&matchonly=1&geoit=xml
+```XML
+    <geodata>
+    <info>
+    <code>222</code>
+    <description>Matched results.</description>
+    <total>105</total>
+    </info>
+    <match>
+    <zip>K1S3P3</zip>
+    <stno>508</stno>
+    <addr>METCALFE ST</addr>
+    <city>OTTAWA</city>
+    <prov>ON</prov>
+    <latt>45.4086980000</latt>
+    <longt>75.6853830000</longt>
+    <name>METCALFE</name>
+    <type>ST</type>
+    <direction/>
+    </match>
+
+....
+    </geodata>
+```
 ####Geocoding Intersections
 http://geocoder.ca/?locate=Highway+401+%26+Yonge+Toronto&geoit=xml
 ```xml

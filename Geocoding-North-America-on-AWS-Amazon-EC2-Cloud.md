@@ -317,7 +317,7 @@ The following parameters must be sent using either a GET or POST HTTP method on 
 
 See http://geocoder.ca/?examples=1#recent
 
-####Optional Parameters 
+####Optional Parameters (from [Geocoder.ca Extended API](http://geocoder.ca/?premium_api=1)
 
 * strict	Optional Parameter for enabling strict parsing of free form location input.	1.
 

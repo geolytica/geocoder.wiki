@@ -1,4 +1,6 @@
-# Many Improvements, including
+Released on September 26, 2016 [Forward and Reverse Geocoder North America (USA, Canada, Mexico)](https://aws.amazon.com/marketplace/pp/B013CW6HOA)
+
+Version 2.1 provides many improvements, including
 
 ## New Data
 

@@ -4,10 +4,10 @@ Version 2.1 provides many improvements, including
 
 ## New Data
 
-* TIGER/Line Shapefiles - New 2016 Shapefiles
+* US TIGER/Line Shapefiles - New 2016 Shapefiles
 * OpenAddresses data. 276,326,180 addresses have been processed as of Monday, Sep 26, 2016
 * Openstreetmap.org data as of Monday, Sep 26, 2016
-* GeoBase - National Road Network (NRN) - as of Monday, Sep 26, 2016
+* Canada GeoBase - National Road Network (NRN) - as of Monday, Sep 26, 2016
 
 ## Performance
 * Various enhancements and optimizations

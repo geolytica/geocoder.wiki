@@ -1,17 +1,24 @@
 # Many Improvements, including
+
 ## New Data
+
 * TIGER/Line Shapefiles - New 2016 Shapefiles
 * OpenAddresses data. 276,326,180 addresses have been processed as of Monday, Sep 26, 2016
 * Openstreetmap.org data as of Monday, Sep 26, 2016
 * GeoBase - National Road Network (NRN) - as of Monday, Sep 26, 2016
+
 ## Performance
 * Various enhancements and optimizations
+
 ## Accuracy
 * More rooftop accuracy. Over 40% of data are now from verified rooftop geo sources
+
 ## Coverage
 * Better coverage of new developments. New data for Mexico
+
 ## Geoparsing
 * Full geoparsing support with clustering and region biasing
+
 ## Address Correction and Standardization
 * Advanced spell checking on mis-spelled street addresses and automated address standardization as per USPS guidelines.
 
